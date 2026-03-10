@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Visit Ablayan Peak</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background-image:url("title.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.overlay{
+background:rgba(0,0,0,0.6);
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.contact{
+background:pink;
+color:black;
+padding:25px;
+border-radius:10px;
+width:300px;
+}
+
+.button{
+margin-top:20px;
+padding:10px 20px;
+background:#27ae60;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>Plan Your Visit</h1>
+
+<div class="contact">
+
+<p><b>Location:</b> Boljoon, Cebu</p>
+
+<p><b>Tourism Office:</b> Boljoon Tourism Office</p>
+
+<p><b>Address:</b> San.Antonio, Caundalog,Boljoon</p>
+
+<p>Discover the natural beauty of Ablayan Peak and enjoy a peaceful mountain adventure.</p>
+
+</div>
+
+
+</div>
+
+</body>
+</html>
+
+</body>
+      </html>
+      
+      <body>
+<script>
+// List of pages to loop
+const pages = ["title.html", "inside.html", "back.html"];
+
+// Time to show each page (in milliseconds)
+const displayTime = 8000; // 5000ms = 10 seconds
+
+// Get current page
+let currentIndex = pages.indexOf(window.location.pathname.split("/").pop());
+
+// Calculate next page
+setTimeout(() => {
+    let nextIndex = (currentIndex + 1) % pages.length;
+    window.location.href = pages[nextIndex];
+}, displayTime);
+</script>
+</body>

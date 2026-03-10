@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ablayan Peak Tourism</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+color:yellow;
+text-align:center;
+background-image:url("ablayan.jpg");
+background-size:cover;
+background-position:center;
+height:100vh;
+}
+
+.overlay{
+background:rgba(0,0,0,0.5);
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+h1{
+font-size:70px;
+}
+
+p{
+font-size:30px;
+}
+
+.button{
+margin-top:20px;
+padding:12px 25px;
+background:#27ae60;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-size:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>Ablayan Peak</h1>
+
+<p>The Paradise Mountain of Boljoon</p>
+
+
+
+</div>
+
+</body>
+</html>
+
+</body>
+      </html>
+      
+      <body>
+<script>
+// List of pages to loop
+const pages = ["title.html", "inside.html", "back.html"];
+
+// Time to show each page (in milliseconds)
+const displayTime = 8000; // 5000ms = 10 seconds
+
+// Get current page
+let currentIndex = pages.indexOf(window.location.pathname.split("/").pop());
+
+// Calculate next page
+setTimeout(() => {
+    let nextIndex = (currentIndex + 1) % pages.length;
+    window.location.href = pages[nextIndex];
+}, displayTime);
+</script>
+</body>

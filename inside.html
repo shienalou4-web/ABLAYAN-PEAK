@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ablayan Peak Highlights</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background-image:url("ablayan.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.overlay{
+background:rgba(0,0,0,0.7);
+min-height:100vh;
+text-align:center;
+padding:40px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+color:black;
+width:260px;
+border-radius:10px;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+}
+
+.desc{
+padding:15px;
+}
+
+.button{
+display:inline-block;
+margin-top:20px;
+padding:10px 25px;
+background:#27ae60;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>Why Visit Ablayan Peak?</h1>
+
+<div class="container">
+
+<div class="card">
+<img src="title2.jpg">
+<div class="desc">
+Enjoy the fresh mountain air and breathtaking scenery.
+</div>
+</div>
+
+<div class="card">
+<img src="camp.jpg">
+<div class="desc">
+Perfect location for hiking,outdoor adventures and perfect for camping with family and friends.
+</div>
+</div>
+
+<div class="card">
+<img src="sunrise.jpg">
+<div class="desc">
+Witness beautiful sunrise and sunset views from the peak.
+</div>
+</div>
+
+</div>
+
+
+
+</div>
+
+</body>
+</html>
+
+</body>
+      </html>
+      
+      <body>
+<script>
+// List of pages to loop
+const pages = ["title.html", "inside.html", "back.html"];
+
+// Time to show each page (in milliseconds)
+const displayTime = 8000; // 5000ms = 10 seconds
+
+// Get current page
+let currentIndex = pages.indexOf(window.location.pathname.split("/").pop());
+
+// Calculate next page
+setTimeout(() => {
+    let nextIndex = (currentIndex + 1) % pages.length;
+    window.location.href = pages[nextIndex];
+}, displayTime);
+</script>
+</body>
